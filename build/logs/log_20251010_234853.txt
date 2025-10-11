@@ -1,0 +1,3 @@
+=== Log started at Fri Oct 10 23:48:53 2025 ===
+[23:48:53.819] [INFO] [APP] Application initialized
+[23:48:53.819] [INFO] [GAME] Game started successfully
