@@ -77,8 +77,8 @@ namespace ClassGame {
             if (ImGui::Button("Log Warning"))    Logger::Warn("GAME", "Invalid move attempted");
             ImGui::SameLine();
             if (ImGui::Button("Log Error"))      Logger::Error("GAME", "Game state corrupted");
-            ImGui::End();
         }
+        ImGui::End();
 
         // --- (Optional) keep your quick ImGui Log demo window for comparison ---
         ImGui::Begin("ImGui Log Demo");

@@ -43,7 +43,7 @@ if(MACOS)
     include_directories(${GLFW_INCLUDE_DIRS})
 elseif(LINUX)
     find_package(OpenGL REQUIRED)
-    # If your distro requires pkg-config for glfw3, you can add it later.
+    find_package(glfw3 REQUIRED)
 endif()
 
 include(CTest)

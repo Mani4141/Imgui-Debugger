@@ -1,0 +1,20 @@
+name: Logger validation
+on:
+  push:
+    branches: ['develop/logger-v2']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: c++ -std=c++17 -O2 -pthread -Wall -Wextra Logger.cpp tests/logger_test.cpp -I. -o logger-test
+      - run: ./logger-test
+  desktop:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build
+      - run: cmake --build build --config Release --parallel 2

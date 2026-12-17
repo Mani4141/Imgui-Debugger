@@ -73,3 +73,6 @@ QUESTIONS I ASKED / CLARIFICATIONS
   - Used a little bit of chatgpt as well as a lot of opensourced githubs and google.
 
 
+
+## Logger V2 (development)
+Original Logger API preserved. Added sequence IDs, revision-aware snapshots, retained/evicted counters, memory-only initialization, nonthrowing directory failure handling, shared case-insensitive message/channel filtering, exact channel filter, pause, copy, timestamps, and per-row context menu. Info filter is now exact Info; Warn+ includes warnings/errors. Clear resets session counts and retained entries, but sequence IDs remain monotonic. File sink remains synchronous, flushed per entry; browser uses memory only. No async logger or throughput claims. Run `c++ -std=c++17 -pthread Logger.cpp tests/logger_test.cpp -I. -o logger-test && ./logger-test`.
