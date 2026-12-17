@@ -16,5 +16,5 @@ jobs:
     runs-on: windows-2022
     steps:
       - uses: actions/checkout@v4
-      - run: cmake -S . -B build
-      - run: cmake --build build --config Release --parallel 2
+      - run: cmake -S . -B ci-build
+      - run: cmake --build ci-build --config Release --parallel 2
